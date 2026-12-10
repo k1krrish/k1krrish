@@ -56,12 +56,9 @@ Third-year B.Tech student in AI &amp; ML at VIT-AP, focused on the part of AI th
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=k1krrish&show_icons=true&border_color=1f2937&bg_color=0b0f19&title_color=22d3ee&text_color=94a3b8&icon_color=8b5cf6&ring_color=22d3ee&border_radius=14&count_private=true&include_all_commits=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k1krrish&layout=compact&border_color=1f2937&bg_color=0b0f19&title_color=22d3ee&text_color=94a3b8&border_radius=14" />
-
 <img src="https://streak-stats.demolab.com?user=k1krrish&background=0b0f19&border=1f2937&ring=22d3ee&fire=8b5cf6&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=94a3b8&border_radius=14" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=k1krrish&bg_color=0b0f19&color=94a3b8&line=22d3ee&point_color=8b5cf6&area=true&area_color=8b5cf6&hide_border=true&title_color=22d3ee&hide_title=true" width="100%" />
+<br/><br/>
 
 <!-- Snake needs .github/workflows/snake.yml (see HOW-TO-USE.md) -->
 <picture>
