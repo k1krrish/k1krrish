@@ -13,23 +13,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate Streak Stats SVG
-        uses: DenverCoder1/github-readme-streak-stats@v1
-        with:
-          user: k1krrish
-          background: "0b0f19"
-          border: "1f2937"
-          ring: "22d3ee"
-          fire: "8b5cf6"
-          currStreakNum: "e5e7eb"
-          sideNums: "e5e7eb"
-          currStreakLabel: "22d3ee"
-          sideLabels: "94a3b8"
-          dates: "94a3b8"
-          border_radius: "14"
-          timezone: "Asia/Kolkata"
-          mode: "daily"
-          output: "assets/streak-stats.svg"
+      - name: Fetch Streak Stats SVG
+        run: |
+          mkdir -p assets
+          curl -fSL "https://streak-stats.demolab.com?user=k1krrish&background=0b0f19&border=1f2937&ring=22d3ee&fire=8b5cf6&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=94a3b8&border_radius=14&timezone=Asia/Kolkata&mode=daily" -o assets/streak-stats.svg
 
       - name: Commit updated SVG
         run: |
