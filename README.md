@@ -56,8 +56,7 @@ Third-year B.Tech student in AI &amp; ML at VIT-AP, focused on the part of AI th
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=k1krrish&background=0b0f19&border=1f2937&ring=22d3ee&fire=8b5cf6&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=94a3b8&border_radius=14" />
-
+<img src="https://streak-stats.demolab.com?user=k1krrish&background=0b0f19&border=1f2937&ring=22d3ee&fire=8b5cf6&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=94a3b8&border_radius=14&timezone=Asia/Kolkata&mode=daily" />
 <br/><br/>
 
 <!-- Snake needs .github/workflows/snake.yml (see HOW-TO-USE.md) -->
